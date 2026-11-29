@@ -1,0 +1,6 @@
+gurobipy
+jupyterlab
+matplotlib
+numpy
+pandas
+scipy
